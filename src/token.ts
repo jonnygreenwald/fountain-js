@@ -174,7 +174,7 @@ export class DialogueBlock implements Block {
                     return [...p, new ParentheticalToken(text)];
                 }
                 if (rules.lyrics.test(text)) {
-                    if (previousToken.type === 'lyrics') {
+                    if (previousToken?.type === 'lyrics') {
                         p[lastIndex].text = 
                                     `${previousToken.text}\n${text.replace(/^~/, '')}`;
                         return p;

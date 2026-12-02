@@ -477,6 +477,17 @@ describe('Fountain Markup Parser', () => {
         expect(actual).toBe(expected);
     });
 
+    it('should parse lyrics immediately after a character cue', () => {
+        const singing = `TREVA
+                        ~Oh my --
+                        ~La~de~da!`;
+
+        let actual = fountain.parse(singing).html.script;
+        let expected = '<div class="dialogue"><h4>TREVA</h4><p class="lyrics">Oh my --<br />La~de~da!</p></div>';
+
+        expect(actual).toBe(expected);
+    });
+
     it('should parse notes', () => {
         const notes = 'INT. TRAILER HOME - DAY\n\n'
                     + 'This is the home of THE BOY BAND, AKA DAN and JACK[[Or did we think of actual names for these guys?]].'

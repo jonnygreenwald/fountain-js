@@ -10,6 +10,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 - Boneyard is preserved as a token instead of stripped form input.
 - Work on options for perserving vertical space in Action per spec.
 
+### Fixed
+
+- Fixed a crash when lyrics immediately follow a character cue.
+
 ## [1.2.4] - 2023-11-13
 
 ### Fixed
